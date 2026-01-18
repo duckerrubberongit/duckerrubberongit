@@ -1,5 +1,11 @@
 ## Hi there 👋
-
+- 🔭 I’m currently working on at **personal projects**
+- 🌱 I’m currently learning **how to improve and order pattherns fot code**
+- 👯 I’m looking to collaborate on **node js, react,typescript and phyton repos**
+- 🤔 I’m looking for help with **learn pattherns**
+- 💬 Ask me about **front end**
+- 📫 How to reach me: ask me on private
+- ⚡ Fun fact: Isn't fun but **important fact** i'm a trans person please understand it's a normal fact!
 <!--
 **duckerrubberongit/duckerrubberongit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
